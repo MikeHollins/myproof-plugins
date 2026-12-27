@@ -1,0 +1,187 @@
+# MyProof Partner Software License
+
+Version 1.0. Effective December 26, 2026.
+
+Copyright (c) 2026 MyProof Inc. All rights reserved.
+
+## 1. Agreement
+
+This License is between MyProof Inc., a Delaware corporation ("Licensor"), and
+the person or organization using the Software ("you"). By installing, copying
+or using the Software, you accept this License. If you act for an organization,
+you confirm that you have authority to bind it. If you do not agree, do not
+install, copy or use the Software.
+
+## 2. Definitions
+
+- **"Software"** means the MyProof plugin for Claude Code that includes this
+  License, with its documentation. It excludes Third-Party Components.
+- **"MyProof Service"** means the verification services, including sandbox
+  services, offered under the MyProof name by Licensor or an operator Licensor
+  authorizes.
+- **"Service Terms"** means the terms you accept to open or use a MyProof
+  account.
+- **"Your Application"** means a website, app or system that you own or operate
+  and that connects to the MyProof Service.
+- **"Permitted Purpose"** means evaluating, developing, testing, operating and
+  supporting the connection between Your Application and the MyProof Service.
+- **"Licensed Patents"** means patent claims that Licensor owns or has the
+  right to license, including claims later granted from pending applications.
+- **"Third-Party Components"** means software owned by others that is included
+  with, or required by, the Software.
+
+## 3. What you may do
+
+While you comply with this License, Licensor grants you a limited,
+non-exclusive, non-transferable and royalty-free copyright license, solely for
+the Permitted Purpose, to:
+
+1. install, run and make reasonable copies of the Software, including in build
+   systems, package caches and backups;
+2. include the Software in Your Application, and host and deliver the browser
+   button to its end users;
+3. use the configuration and styling options described in the documentation;
+   and
+4. copy and adapt, within Your Application, the code samples in the
+   documentation and the integration code that MyProof setup tools generate for
+   you.
+
+Your end users may run the browser button only as part of Your Application.
+Your contractors, and automated tools or AI agents acting for you, may use the
+Software on your behalf. You are responsible for their compliance.
+
+Bundling, compiling or minifying the Software as part of an ordinary build is
+allowed. The Software is licensed, not sold. Fees for the MyProof Service, if
+any, are set by the Service Terms.
+
+## 4. What you may not do
+
+Except as Section 3 allows, or as the law allows despite this restriction, you
+may not:
+
+1. use the Software with, or to imitate, any verification service other than
+   the MyProof Service, except for local test substitutes used to test Your
+   Application;
+2. sell, rent, publish, sublicense or distribute the Software on its own or as
+   part of a developer toolkit;
+3. use the Software to build or improve a product or service that competes with
+   the MyProof Service;
+4. modify the Software or create derivative works from it, or copy its code
+   into other products, except that you may make the changes Your Application
+   needs to work with the MyProof Service;
+5. reverse engineer the Software, except to the extent the law does not allow
+   this restriction;
+6. remove or bypass its security, consent or verification checks, or
+   misrepresent a verification result;
+7. remove ownership, license or patent notices; or
+8. use the Software unlawfully.
+
+Good-faith security testing of your own integration, reported privately to
+Licensor, does not breach this Section.
+
+## 5. Limited patent permission
+
+While you comply with this License, Licensor grants you a limited,
+non-exclusive, non-transferable and royalty-free license under the Licensed
+Patents. It covers only claims that would necessarily be infringed by your use
+of the Software, in the form Licensor supplies it or as changed under
+Section 4(4), as Section 3 allows and for the Permitted Purpose.
+
+This permission does not cover other software or services, or any combination
+other than the Software used in Your Application with the MyProof Service. It
+ends when this License ends. To the fullest extent the law allows, no other
+patent right is granted, whether by implication, estoppel or otherwise.
+
+This License ends immediately if you start a patent claim alleging that the
+Software or the MyProof Service infringes a patent.
+
+Nothing in this License states that a particular patent has been issued or that
+the Software practices a particular claim.
+
+## 6. Ownership and feedback
+
+Licensor and its licensors keep all rights not expressly granted. You keep your
+rights in Your Application, excluding the Software. If you send feedback,
+Licensor may use it without restriction or payment, but may not identify you
+publicly without your consent.
+
+## 7. MyProof name and marks
+
+You may display the MyProof name and shield only as they appear in the browser
+button, or as the documentation allows, to identify your use of the MyProof
+Service. You may not alter them or suggest endorsement or partnership beyond
+that use. No other trademark right is granted.
+
+## 8. Third-Party Components
+
+Third-Party Components are governed by their own licenses, which are listed in
+THIRD-PARTY-NOTICES.md or supplied with those components. Nothing in this
+License limits your rights under those licenses.
+
+## 9. Service Terms
+
+The Service Terms govern your account, credentials, fees, personal data and use
+of the MyProof Service. This License governs the Software. If they conflict,
+this License controls for rights in the Software, and the Service Terms control
+for everything else.
+
+This License does not entitle you to an account, support, updates or continued
+availability of the MyProof Service.
+
+## 10. Changes
+
+Licensor may release later versions of the Software under different terms.
+Those terms apply only to the versions they accompany.
+
+## 11. Ending this License
+
+You may end this License at any time by ceasing all use of the Software and
+deleting your copies. It ends automatically:
+
+1. if you breach it and do not correct the breach within 30 days after
+   notice;
+2. immediately, if you breach Section 4(2), 4(3) or 4(6), or the breach cannot
+   be corrected; or
+3. when your access to the MyProof Service permanently ends.
+
+If you never had an account, this License covers evaluation only. When this
+License ends, you must stop using the Software and remove it from Your
+Application. If it ends without your breach, you have 30 days to do so. You
+may keep routine backups until they expire, but may not use them. Sections 4 to
+6 and 11 to 14 continue, except for the permission granted in Section 5.
+
+## 12. No warranty
+
+TO THE FULLEST EXTENT THE LAW ALLOWS, THE SOFTWARE IS PROVIDED "AS IS" AND "AS
+AVAILABLE", WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED. THIS INCLUDES
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND
+NON-INFRINGEMENT. LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL BE
+ERROR-FREE OR UNINTERRUPTED, OR WILL SATISFY ANY LEGAL OR REGULATORY
+REQUIREMENT THAT APPLIES TO YOU.
+
+## 13. Limit of liability
+
+TO THE FULLEST EXTENT THE LAW ALLOWS, LICENSOR IS NOT LIABLE FOR INDIRECT,
+INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR LOST PROFITS,
+REVENUE, DATA OR GOODWILL. LICENSOR'S TOTAL LIABILITY RELATING TO THIS LICENSE
+OR THE SOFTWARE WILL NOT EXCEED US$100. THESE LIMITS DO NOT APPLY WHERE THE
+LAW DOES NOT ALLOW THEM.
+
+## 14. General terms
+
+- **Export and sanctions:** You must follow the export and sanctions laws that
+  apply to your use of the Software.
+- **Transfer:** You may not transfer this License without Licensor's written
+  consent, except to a successor to all of the business that operates Your
+  Application. Licensor may transfer it, including to an affiliate or to a
+  company that acquires the Software.
+- **Governing law and courts:** The laws of the State of New York govern this
+  License, without regard to conflict-of-law rules. Disputes will be decided by
+  the state and federal courts located in New York.
+- **Injunctions:** Either party may ask a court for an order to stop misuse of
+  its intellectual property.
+- **Whole agreement:** This License is the whole agreement about rights in the
+  Software, subject to Section 9. A waiver must be in writing. If part of it
+  cannot be enforced, the rest remains in effect.
+- **Notices and licensing questions:** DrHollins@MyProof.ai, or
+  MyProof Inc., 8 The Green, Suite B, Dover, DE 19901

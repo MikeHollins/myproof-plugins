@@ -1,0 +1,31 @@
+{
+  "name": "myproof",
+  "version": "1.1.0",
+  "description": "Run MyProof checks, turn plain-English requirements into policies, and add verification to your app.",
+  "author": {
+    "name": "MyProof",
+    "url": "https://myproof.ai"
+  },
+  "homepage": "https://myproof.ai/developers",
+  "privacyPolicyUrl": "https://myproof.ai/privacy",
+  "keywords": [
+    "identity",
+    "age-verification",
+    "privacy",
+    "zero-knowledge"
+  ],
+  "displayName": "MyProof",
+  "icon": "./icon.png",
+  "license": "LicenseRef-MyProof-Partner-Software-License-1.0",
+  "documentationUrl": "https://myproof.ai/developers/agents.md",
+  "supportUrl": "https://myproof.ai/contact",
+  "termsOfServiceUrl": "https://myproof.ai/partner-terms",
+  "engines": {
+    "claude-code": ">=2.1.296"
+  },
+  "network": {
+    "hosts": [
+      "myproof.ai"
+    ]
+  }
+}

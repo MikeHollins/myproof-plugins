@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "myproof": {
+      "type": "http",
+      "url": "https://myproof.ai/mcp"
+    }
+  }
+}

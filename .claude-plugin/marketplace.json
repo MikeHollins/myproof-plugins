@@ -1,0 +1,16 @@
+{
+  "name": "myproof-plugins",
+  "description": "MyProof plugins for Claude Code: identity and age checks that keep the ID on the person's own phone.",
+  "owner": {
+    "name": "MyProof Inc.",
+    "url": "https://myproof.ai"
+  },
+  "plugins": [
+    {
+      "name": "myproof",
+      "source": "./plugins/myproof",
+      "description": "Run MyProof checks, turn plain-English requirements into policies, and add verification to your app.",
+      "category": "security"
+    }
+  ]
+}
