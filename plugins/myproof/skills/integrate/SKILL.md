@@ -1,6 +1,6 @@
 ---
 name: integrate
-description: Adds MyProof verification to the user's own website or app, from an empty account to tested code. Load this before calling any MyProof setup tool, even only to get the key. Sets up the MyProof sandbox workspace and key, writes the server routes and the Verify with MyProof button, checks results safely, and tests pass and fail without a phone. Use when someone wants to set up MyProof, carry on or finish setting it up, get or save a MyProof sandbox key, finish a test check as pass, fail or expired, add, wire up, test, fix or review a MyProof integration, an age gate or an ID check button, or asks about MyProof result webhooks, the SDK, usage or charges.
+description: Adds MyProof identity verification to the user's own website or app, from an empty account to tested code. Load this before calling any MyProof setup tool, even only to get the key. Sets up the MyProof sandbox workspace and key, writes the server routes and the Verify with MyProof button, checks results safely, and tests pass and fail without a phone. Use when someone wants to set up MyProof, carry on or finish setting it up, get or save a MyProof sandbox key, finish a test check as pass, fail or expired, add, wire up, test, fix or review a MyProof integration, an ID check button or an age gate, or asks about MyProof result webhooks, the SDK, usage or charges.
 argument-hint: "[what to protect, for example checkout]"
 ---
 

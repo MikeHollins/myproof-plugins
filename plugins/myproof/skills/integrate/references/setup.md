@@ -65,7 +65,7 @@ To call off a waiting change, send the list in `returnUrls` again.
 
 | Error | Say and do |
 | --- | --- |
-| `SIGNUP_INVITE_REQUIRED` | New accounts need an invite code for now. Don't ask for the code in the chat. Ask the person to open `portalUrl`, sign in with the same account, and create the workspace there with this name and return address. That form takes the invite code and the terms together. Then call `get_setup_status` again. |
+| `SIGNUP_INVITE_REQUIRED` | Not sent while sign-up is open, as it is now. This server takes new accounts by invite code. Don't ask for the code in the chat. Ask the person to open `portalUrl`, sign in with the same account, and create the workspace there with this name and return address. That form takes the invite code and the terms together. Then call `get_setup_status` again. |
 | `SIGNUP_CLOSED` | New accounts are closed for now. |
 | `OWNER_WORKSPACE_LIMIT_REACHED` | This person has as many workspaces as one owner can use. Work on one from `otherWorkspaces`. |
 | `RETURN_URL_NOT_ALLOWED` | Use a public HTTPS address on a site they control, without a port or `#`. |

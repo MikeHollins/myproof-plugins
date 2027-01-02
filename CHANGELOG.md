@@ -3,6 +3,15 @@
 Changes to the MyProof plugin for Claude Code. Each version has one entry, newest
 first.
 
+## 1.1.1 - 2027-01-02
+
+- Anyone can sign up. An invite code is no longer needed.
+- The texts describe MyProof as identity verification. Age is one of the checks.
+- The README says what going live needs today.
+- Usage and error texts describe prepaid checks: live checks pause when the
+  balance reaches zero.
+- Shorter notes on the sex marker and REAL ID in the policy cookbook.
+
 ## 1.1.0 - 2026-12-26
 
 First version meant for publication.

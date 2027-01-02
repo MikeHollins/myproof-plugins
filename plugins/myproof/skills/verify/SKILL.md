@@ -1,6 +1,6 @@
 ---
 name: verify
-description: Runs a MyProof age or ID check from start to result, and explains what a result really means. Load this before calling any MyProof tool to start or read a check, even for a quick question. Use when someone wants to check or verify a real person's age or ID, for example "check that my customer is over 21", even if they do not say MyProof, asks whether a customer passed or how a MyProof request (pr_...) ended, wants to try a check or see which ones are available, asks what an MP- code means, or when MyProof will not connect or sign in. Not for "use the 30 and older rule that I saved in our shop app": choosing the rule that a shop or app uses is the policy skill.
+description: Runs a MyProof identity check from start to result, and explains what a result really means. Load this before calling any MyProof tool to start or read a check, even for a quick question. Use when someone wants to check or verify a real person's ID or age, for example "check that my customer is over 21", even if they do not say MyProof, asks whether a customer passed or how a MyProof request (pr_...) ended, wants to try a check or see which ones are available, asks what an MP- code means, or when MyProof will not connect or sign in. Not for "use the 30 and older rule that I saved in our shop app": choosing the rule that a shop or app uses is the policy skill.
 argument-hint: "[what to check, or a request ID]"
 ---
 

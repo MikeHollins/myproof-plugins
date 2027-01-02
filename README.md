@@ -1,6 +1,6 @@
 # MyProof plugins for Claude Code
 
-MyProof plugins for Claude Code: identity and age checks that keep the ID on the person's own phone.
+MyProof plugins for Claude Code: identity verification that keeps the ID on the person's own phone.
 
 ```text
 /plugin marketplace add MikeHollins/myproof-plugins

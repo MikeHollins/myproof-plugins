@@ -337,7 +337,7 @@ Send `Authorization: ApiKey <key>` from the server only. The start body is `poli
 | `408` or `5xx` | The clients above already retry. Then show "try again" |
 | `409 IDEMPOTENCY_CONFLICT` | The key was reused with a different body, which is a bug in the app |
 | `401 CREDENTIAL_NOT_READY` | The key is new and not active yet. Wait for `Retry-After`. Do not replace it |
-| `402 PAID_PLAN_REQUIRED` | The free live checks are used up. The workspace owner decides in the portal. Do not retry |
+| `402 PAID_PLAN_REQUIRED` | No live checks are left. The workspace owner can buy more in the portal. Do not retry |
 | Other `401` or `403` | Key, policy or return address is not approved. Do not retry |
 | `FAILED` or `EXPIRED` | Not accepted. Offer a new check with a new intent |
 

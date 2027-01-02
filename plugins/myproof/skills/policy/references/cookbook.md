@@ -28,7 +28,7 @@ A valid example is not a live check. The preview and the assigned list decide th
 | The license itself, for car rental and the like | `doc_type_in` | `["2"]` | License |
 
 - Issuing country on a license recognizes fewer countries than on the other ID. The preview reports a code it cannot use.
-- Sex marker on a license relies on the App Clip's signed statement that the printed front matches the barcode. MyProof's server checks that statement; it is not part of the proof. Older App Clip versions cannot do it. Tell the person.
+- Sex marker is available on licenses and passports. It needs a current App Clip. Tell the person.
 - Codes in `allow` are always strings, even numbers.
 - An expired ID is always refused. There is no way to accept one, and no requirement to add for it.
 - Combine requirements with `{"operator": "all", "args": [...]}` or `"any"`, using 2 to 8 entries. A single requirement stands alone, without an operator.
@@ -264,7 +264,7 @@ Not possible: accept both IDs. For a business that needs the license itself, use
 
 ### Has a REAL ID
 
-Not possible: the marker on the card is not cross-checked. Nothing else on a license stands in for it. What a license can show is age, the address state, days since it was issued, the issuing country and the sex marker.
+Not possible. MyProof doesn't offer a REAL ID check. What a license can show is age, the address state, days since it was issued, the issuing country and the sex marker.
 
 <!-- policy id=real-id expect=POLICY_BLOCKED_CAPABILITY runnable=n/a -->
 ```json

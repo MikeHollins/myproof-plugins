@@ -1,7 +1,7 @@
 {
   "name": "myproof",
-  "version": "1.1.0",
-  "description": "Run MyProof checks, turn plain-English requirements into policies, and add verification to your app.",
+  "version": "1.1.1",
+  "description": "Identity verification for your app. Run MyProof checks, turn plain-English requirements into policies, and add the checks to your app.",
   "author": {
     "name": "MyProof",
     "url": "https://myproof.ai"
@@ -9,10 +9,11 @@
   "homepage": "https://myproof.ai/developers",
   "privacyPolicyUrl": "https://myproof.ai/privacy",
   "keywords": [
+    "identity-verification",
     "identity",
-    "age-verification",
     "privacy",
-    "zero-knowledge"
+    "zero-knowledge",
+    "age-verification"
   ],
   "displayName": "MyProof",
   "icon": "./icon.png",

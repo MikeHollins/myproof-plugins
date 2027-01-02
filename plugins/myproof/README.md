@@ -1,16 +1,17 @@
 # MyProof for Claude Code
 
-Version 1.1.0
+Version 1.1.1
 
-MyProof checks a fact about a person, such as their age, without giving you
-their ID. The person scans their ID on their own iPhone. You get the answer, not
-the document. This plugin lets you run those checks, write rules for them and add
-them to your own app, by talking to Claude.
+MyProof is identity verification that runs on a person's own iPhone. They scan
+their ID, and you get a yes or no for what you need to know, such as their
+citizenship, the address state on their license or their age. You get the answer,
+not the document. This plugin lets you run those checks, write rules for them and
+add them to your own app, by talking to Claude.
 
 ## Status
 
-This is a developer preview, by invitation. You can sign in with any MyProof
-account, and you need an invite code to create a workspace.
+This is a developer preview. Anyone can sign up, and you don't need an invite
+code.
 
 ## Install
 
@@ -35,7 +36,7 @@ If the commands do not show up, or you are asked to reload, run
 ## Sign in and set up
 
 1. If you have no MyProof account, create one at
-   https://myproof.ai/developers. You may need an invite code.
+   https://myproof.ai/developers.
 2. In Claude Code, type `/mcp`, choose the MyProof server and choose
    **Authenticate**.
 3. Your browser opens. Sign in and approve the request. You do this once.
@@ -51,8 +52,8 @@ Ask in your own words, or type a command:
 | Command | What it does | Example |
 | --- | --- | --- |
 | `/myproof:verify` | Starts a check and explains the result | "Check that I'm over 21" |
-| `/myproof:policy` | Turns a requirement into a rule and says whether it is live, sandbox only or not possible | "21 or over with a Texas address on the license" |
-| `/myproof:integrate` | Adds MyProof to your own app | "Add an age check to my checkout" |
+| `/myproof:policy` | Turns a requirement into a rule and says whether it is live, sandbox only or not possible | "A Texas address on the license, and 21 or over" |
+| `/myproof:integrate` | Adds MyProof to your own app | "Add an ID check to my checkout" |
 
 A real check needs an iPhone with iOS 16.1 or later and a physical ID. Claude
 gives you a link. Open it on the iPhone, finish the scan, then ask Claude for the
@@ -61,8 +62,10 @@ result.
 ## Sandbox and live
 
 - **Live:** the public check is 21+ with a valid, unexpired driver's license or passport.
-  MyProof must approve any other check before it can go live. For now, new accounts
-  get sandbox keys only, and MyProof opens live use with each business.
+  A rule built only from conditions that are approved for production needs no
+  review. If yours needs one, the portal says so. Going live needs a MyProof
+  license. Licenses go on sale soon, and until then new accounts get sandbox keys
+  only.
 - **Sandbox:** for testing. You can try other rules here, and finish a test check
   without a phone. A test result is labelled as simulated and proves nothing about
   a person.
@@ -150,7 +153,7 @@ workspace.
 | `prove_site` | Prove control of a site | Sandbox only |
 | `issue_sandbox_key` | Get the sandbox key into the project | Sandbox only |
 | `finish_test_check` | Finish a sandbox check without a phone | Sandbox only |
-| `get_usage` | Read usage and charges | Sandbox only |
+| `get_usage` | Read usage and balance | Sandbox only |
 | `list_verification_options` | List MyProof verification options | All connections |
 | `start_verification` | Start a MyProof check | All connections |
 | `get_verification_result` | Get a MyProof verification result | All connections |
